@@ -1,2 +1,2 @@
 # sandbox
-A testing repo of activities
+A testing repo of all activities
